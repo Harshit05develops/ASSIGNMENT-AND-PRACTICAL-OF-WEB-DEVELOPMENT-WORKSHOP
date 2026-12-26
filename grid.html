@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        .box{background-color: thistle;
+        height: 100px;
+width: 100px;
+display: flex;}
+.container{
+    display: grid;
+    grid-template-rows: repeat(3,1fr);
+    grid-template-columns: repeat(3,1fr);
+
+
+
+}
+.first{background-color: aquamarine;}
+    
+    </style>
+</head>
+<body style="background-color: black; display: flex;  justify-content: center;height: 100vh; align-items: center; ">
+    <div class="container">
+        <div class="box first ">first</div>
+        <div class="box second ">second</div>
+        <div class="box third ">third</div>
+        <div class="box ">  fifth</div>
+        <div class="box  fifth">  fifth</div>
+        <div class="box six ">six</div>
+        <div class="box  seven">seven</div>
+        <div class="box eight ">eight</div>
+    </div>
+</body>
+</html>
