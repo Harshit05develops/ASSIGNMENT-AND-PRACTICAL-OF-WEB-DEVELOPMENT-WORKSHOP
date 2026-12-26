@@ -1,0 +1,18 @@
+*{padding: 0px;
+margin: 0px;
+
+box-sizing: border-box;}
+body{background-color: black;}
+.container{
+    display: grid;
+    grid-template-rows: repeat(8,1fr);
+    grid-template-columns: repeat(8,1fr);
+    
+    background-color: indianred;
+    width:min(90vw,75vh,600px);
+    aspect-ratio: 1/1;
+    margin: auto;
+
+}
+.white{background-color: white;}
+.brown{background-color: brown;}
