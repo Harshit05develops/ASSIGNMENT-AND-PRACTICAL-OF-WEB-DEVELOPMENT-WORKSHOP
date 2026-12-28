@@ -1,0 +1,14 @@
+.container{height: 200px;
+width: 300px;
+background-color: white;
+border: 10px solid white;
+display: flex;
+justify-content: center;
+align-items: center; }
+.box{height: 100px;
+width: 100px;
+margin: 10px;}
+.circle{
+background-color: red;
+border-radius: 50px;
+}
